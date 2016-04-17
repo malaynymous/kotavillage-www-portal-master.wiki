@@ -1,7 +1,6 @@
 In the current nighlies, there is the ability to customise the printed tickets with CSS and HTML. The menu item is Ticket Print Settings.
 
 Example by malaynymous
-https://avatars3.githubusercontent.com/u/18498242?v=3&u=16bc05c81bd73a28c7b7d413a0d762043ce4d8bb&s=140
 
 Pre HTML
 
