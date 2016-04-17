@@ -7,4 +7,4 @@ The newest builds support a "Free Login" button. This allows users to login with
 
 That's it, now your login page should include a Free Login button that gives automatic access like this "Free Access" button below!
 
-[[images/FreeLogin.png]]
+https://github.com/GraseHotspot/grase-www-portal/wiki/images/FreeLogin.png
