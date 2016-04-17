@@ -2,7 +2,7 @@ Advanced Settings
 
 There are a number of advanced settings for activating features that haven't yet had enough testing. Here are some details of them
 
-All settings can be access at http://graseserver/grase/radmin/advancedsettings.php however, because there is no validation of what you submit on this page, you can seriously break your install if you play with them.
+All settings can be access at http://kotavillageserver/kotavillage/radmin/advancedsettings.php however, because there is no validation of what you submit on this page, you can seriously break your install if you play with them.
 Change username / password length
 
     passwordLength
